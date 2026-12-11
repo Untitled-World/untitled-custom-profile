@@ -4,6 +4,9 @@
   "kind": "custom_profile",
   "mode": "parent-only",
   "childManaged": false,
+  "children": [
+    "untitled-custom-profile-collection"
+  ],
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-custom-profile/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-custom-profile/",
